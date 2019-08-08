@@ -10,7 +10,9 @@
 
 ### [バージョンごとの追加機能](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/Roadmap)
 
-# [**API reference 📚**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)
+---
+
+# [**リファレンス 📚**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)
 
 ### [画像付きリファレンス](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/API-reference)
 
@@ -30,6 +32,8 @@
 
 ### [Web上の実行環境](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/Web-Trial)
 
+---
+
 # **GUIライブラリ連携**
 
 ### [[OpenSiv3D]]
@@ -37,6 +41,8 @@
 ### [[DxLib]]
 
 ### [[openFrameworks]]
+
+---
 
 # **エンジン対応**
 
