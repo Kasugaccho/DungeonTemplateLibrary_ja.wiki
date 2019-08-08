@@ -16,7 +16,7 @@
 
 ### [標準リファレンス](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)
 
-### [[Matrixの種類]]
+### [Matrixの種類](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/Matrix%E3%81%AE%E7%A8%AE%E9%A1%9E)
 
 ### [地形生成の違い](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E5%9C%B0%E5%BD%A2%E7%94%9F%E6%88%90%E9%81%B8%E3%81%B3%E3%81%AE%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88)
 
