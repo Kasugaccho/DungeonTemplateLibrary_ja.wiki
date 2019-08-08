@@ -1,4 +1,4 @@
-# 目次の言語を選択
+# 目次の言語
 
 ### [>> 英語(English)](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki)
 
