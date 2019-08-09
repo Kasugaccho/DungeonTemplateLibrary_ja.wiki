@@ -6,6 +6,14 @@
 
 ---
 
+# [ダウンロード 📥](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases)
+
+### [ダウンロード 📥](https://github.com/Kasugaccho/DungeonTemplateLibrary/releases)
+
+### [Web上の実行環境 🏷](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/Web-Trial)
+
+---
+
 ### [バージョン情報](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3)
 
 ### [バージョンごとの追加機能](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/Roadmap)
@@ -29,8 +37,6 @@
 ### [**[0.3.X]以前のリファレンス**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%5B0.3.X%5D%E4%BB%A5%E5%89%8D%E3%81%AE%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)
 
 ### [地形生成一覧🌏](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E5%9C%B0%E5%BD%A2%E7%94%9F%E6%88%90%E4%B8%80%E8%A6%A7)
-
-### [Web上の実行環境](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/Web-Trial)
 
 ---
 
