@@ -21,7 +21,7 @@
 
 # [**リファレンス 📚**](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)
 
-### [画像付きリファレンス 📚](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/API-reference)
+### [画像付リファレンス 📚](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/API-reference)
 
 ### [標準リファレンス 📋](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)
 
