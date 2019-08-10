@@ -1,8 +1,7 @@
-# 目次の言語 🌐
+### 目次の言語 🌐
 
-### [>> English 🇬🇧](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki)
-
-### [>> 日本語 🇯🇵](https://github.com/Kasugaccho/DungeonTemplateLibrary_ja/wiki)
+[**English** 🇬🇧](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki)
+[**/ 日本語** 🇯🇵](https://github.com/Kasugaccho/DungeonTemplateLibrary_ja/wiki)
 
 ---
 
