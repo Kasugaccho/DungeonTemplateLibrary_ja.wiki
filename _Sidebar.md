@@ -11,7 +11,7 @@
 
 ### [Web上の実行環境 🏷](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/Web-Trial)
 
-### [画像ビューア 📥](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/Image-Viewer)
+### [画像ビューア 📥](https://github.com/Kasugaccho/DungeonTemplateLibrary/wiki/%E7%94%BB%E5%83%8F%E3%83%93%E3%83%A5%E3%83%BC%E3%82%A2)
 
 ---
 
